@@ -4,6 +4,8 @@ A small Windows note overlay pinned at the top-center of the screen. It is exclu
 
 Requires Windows 10 2004+ (x64).
 
+**Download:** https://github.com/biko1122/OverlayNote/releases/latest (OverlayNote.exe, no install needed).
+
 ## Hotkeys
 - Ctrl+Alt+N: show/hide
 - Ctrl+Alt+M: toggle click-through
